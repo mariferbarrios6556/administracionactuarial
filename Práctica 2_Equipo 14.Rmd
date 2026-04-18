@@ -1,0 +1,21 @@
+# Práctica 2
+
+## Equipo 14
+
+### Ejercicio 1: Modelo de frecuencias actuariales
+- Explicación de cómo funcionan los modelos de frecuencias en el ámbito actuarial.
+
+### Ejercicio 2: Análisis de datos
+- Usar conjuntos de datos para analizar frecuencias actuariales y sus distribuciones.
+
+### Ejercicio 3: Aplicación de la teoría
+- Aplicar conceptos teóricos a casos prácticos de la vida real.
+
+### Ejercicio 4: Cálculo de primas
+- Cálculo de primas usando modelos de frecuencias actuariales.
+
+### Ejercicio 5: Evaluación de riesgos
+- Entender cómo los modelos de frecuencias ayudan en la evaluación de riesgos.
+
+### Ejercicio 6: Conclusiones
+- Conclusiones generales sobre los modelos de frecuencias actuariales y su importancia.
